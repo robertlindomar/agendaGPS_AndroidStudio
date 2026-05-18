@@ -35,7 +35,8 @@
     <string name="maps_not_available">Nenhum app de mapas disponível</string>
 
     <string name="notification_channel_proximity">Proximidade</string>
-    <string name="notification_channel_proximity_desc">Alertas quando você estiver perto de um contato</string>
+    <string name="notification_channel_proximity_desc">Alertas quando você estiver perto de um
+        contato</string>
     <string name="notification_proximity_title">Contato próximo</string>
     <string name="notification_proximity_body">Você está perto de %1$s</string>
 
