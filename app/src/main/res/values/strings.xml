@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">agedaGPS</string>
+
+    <string name="nav_contacts">Contatos</string>
+    <string name="nav_map">Mapa</string>
+    <string name="nav_search">Busca</string>
+
+    <string name="contact_form_title">Contato</string>
+    <string name="add_contact">Adicionar contato</string>
+    <string name="no_contacts">Nenhum contato cadastrado.\nToque em + para adicionar.</string>
+    <string name="no_search_results">Nenhum resultado encontrado</string>
+
+    <string name="hint_name">Nome</string>
+    <string name="hint_phone">Telefone</string>
+    <string name="hint_email">E-mail</string>
+    <string name="hint_address">Endereço</string>
+    <string name="field_required">Campo obrigatório</string>
+
+    <string name="save">Salvar</string>
+    <string name="delete">Excluir</string>
+    <string name="use_my_location">Usar minha localização</string>
+    <string name="navigate_to_contact">Ir até contato</string>
+
+    <string name="no_location">Sem localização</string>
+    <string name="location_saved">Localização salva</string>
+    <string name="location_captured">Localização capturada</string>
+    <string name="location_error">Não foi possível obter a localização</string>
+    <string name="location_permission_denied">Permissão de localização negada</string>
+    <string name="location_coordinates">Lat: %1$.5f, Lon: %2$.5f</string>
+
+    <string name="search_hint">Buscar por nome ou telefone</string>
+    <string name="sort_nearest">Mais próximos</string>
+    <string name="nearest_contact">Mais próximo: %1$s</string>
+
+    <string name="maps_not_available">Nenhum app de mapas disponível</string>
+
+    <string name="notification_channel_proximity">Proximidade</string>
+    <string name="notification_channel_proximity_desc">Alertas quando você estiver perto de um contato</string>
+    <string name="notification_proximity_title">Contato próximo</string>
+    <string name="notification_proximity_body">Você está perto de %1$s</string>
+
+    <string name="erro_salvar">Erro ao salvar</string>
+    <string name="erro_excluir">Erro ao excluir</string>
+</resources>

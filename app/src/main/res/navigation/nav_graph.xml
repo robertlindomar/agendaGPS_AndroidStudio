@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/fragmentoListaContatos">
+
+    <fragment
+        android:id="@+id/fragmentoListaContatos"
+        android:name="com.example.agedagps.ui.contact.FragmentoListaContatos"
+        android:label="@string/nav_contacts"
+        tools:layout="@layout/fragment_contact_list">
+        <action
+            android:id="@+id/acao_listaContatos_para_formularioContato"
+            app:destination="@id/fragmentoFormularioContato" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/fragmentoFormularioContato"
+        android:name="com.example.agedagps.ui.contact.FragmentoFormularioContato"
+        android:label="@string/contact_form_title"
+        tools:layout="@layout/fragment_contact_form" />
+
+    <fragment
+        android:id="@+id/fragmentoBusca"
+        android:name="com.example.agedagps.ui.search.FragmentoBusca"
+        android:label="@string/nav_search"
+        tools:layout="@layout/fragment_search" />
+
+</navigation>

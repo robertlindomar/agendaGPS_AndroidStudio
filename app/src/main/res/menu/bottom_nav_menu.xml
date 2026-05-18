@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/fragmentoListaContatos"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="@string/nav_contacts" />
+    <item
+        android:id="@+id/fragmentoBusca"
+        android:icon="@android:drawable/ic_menu_search"
+        android:title="@string/nav_search" />
+</menu>
